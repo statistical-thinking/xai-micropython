@@ -1,3 +1,7 @@
+[![DOI](https://jose.theoj.org/papers/10.21105/jose.00379/status.svg)](https://jose.theoj.org/papers/10.21105/jose.00379)
+
+------------------------------------------------------------------------------------------
+
 ![title](images/xai_micropython.png)
 
 # XAI-MICROPYTHON
